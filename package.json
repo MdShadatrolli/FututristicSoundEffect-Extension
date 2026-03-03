@@ -2,7 +2,7 @@
   "name": "futuristic-sound-effects",
   "displayName": "futuristic-sound-effects",
   "description": "Plays sound on terminal success and failure",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "engines": {
     "vscode": "^1.107.0"
   },
